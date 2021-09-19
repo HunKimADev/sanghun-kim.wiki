@@ -1,3 +1,4 @@
 - [**Home**](https://github.com/HunKimADev/sanghun-kim/wiki)
 - 기획
-  - [Wireframe]()
+  - [Requirements]()
+  - [Wireframe](https://github.com/HunKimADev/sanghun-kim/wiki/Wireframe)
